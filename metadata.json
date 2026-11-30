@@ -1,0 +1,6 @@
+{
+  "name": "Huellitas Locales",
+  "description": "Red comunitaria local de mascotas, alertas vecinales, carnet de vacunas y directorio de negocios pet en Los Reyes Ixtacala, Tlalnepantla y Coacalco.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
